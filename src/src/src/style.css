@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  border-bottom: 1px solid #263449;
+}
+
+.header h1 {
+  font-size: 27px;
+  color: #38bdf8;
+}
+
+.header span {
+  color: #94a3b8;
+}
+
+.welcome {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 30px;
+  text-align: center;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px #0005;
+}
+
+.logo {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.welcome-card h2 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.welcome-card p {
+  color: #94a3b8;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin: 7px 0;
+  border: none;
+  border-radius: 12px;
+  background: #0ea5e9;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0284c7;
+}
+
+button.secondary {
+  background: transparent;
+  border: 1px solid #475569;
+}
+
+footer {
+  padding: 22px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .welcome-card {
+    padding: 30px 20px;
+  }
+}
